@@ -1,3 +1,5 @@
+
+
 # BlueWand SDK (Proof of Concept)
 
 
@@ -10,7 +12,7 @@ This is a proof of concept using cross platform server/client architecture for b
 I also chose [Go](https://golang.org/) to write the sample server & client for its portability, you can simply generate a client in your preferred language and communicate to my prebuilt server.
 
 Darwin (MacOS) is prebuilt and stored at the [/bin folder](https://github.com/anzellai/bluewand/tree/master/bin).
-Linux plafform is being worked on due to dynamic linking, in coming releases we will use static linking so binary can be prebuilt.
+Linux platform is being worked on due to dynamic linking, in coming releases we will use static linking so binary can be prebuilt.
 Windows platform support will come in later releases, probably in FFI with native Windows DLL for Bluetooth LE support. No concrete timeline yet, but we will release this hopefully in early 2019.
 
 
